@@ -2,7 +2,7 @@
 
 An Android app that turns your M-Pesa transaction history into clear spending analytics, processed on your device.
 
-> **This repository hosts downloadable builds only.** The source code is private for now.
+> **This repository hosts downloadable builds only.**
 
 ## Download
 
