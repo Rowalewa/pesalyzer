@@ -8,6 +8,8 @@ An Android app that turns your M-Pesa transaction history into clear spending an
 
 Get **Pesalyzer Demo** from the [latest release](https://github.com/Rowalewa/pesalyzer/releases/latest). The demo runs on fictional sample data. It asks for no SMS access and no sign-in, so you can explore every screen without sharing anything.
 
+Sample data is generated when you first open the app and covers the 180 days before that day. The screenshots below were taken on 30 November 2026.
+
 <p>
   <img src="screenshots/01-home.jpg" width="220" alt="Home: financial health and balance gap" />
   <img src="screenshots/02-insights.jpg" width="220" alt="Insights: balance over time and recurring payments" />
